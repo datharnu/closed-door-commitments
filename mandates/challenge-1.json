@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "mandateId": "challenge-1",
+  "side": "seller",
+  "item": "Leica M6 film camera (1986, black chrome) with 35mm Summicron",
+  "currency": "USD",
+  "targetCents": 320000,
+  "rounds": 8,
+  "maxConcessionBp": 3500,
+  "marginBp": 1500,
+  "tickCents": 500,
+  "cSched": "d4ee185d9c5748007ed568ecffb2bdf12e370fd9c3d175595baec130d4ba77ec",
+  "cLimit": "f0e4252c52ed5b9ced032b8f12336254c3b30c6ed8f167618b28aeaaba208154",
+  "keeperKey": "WyFVmp0r6YEPncI5n_6p9AVZzIav6lwYYvPDnrnxVuU",
+  "publishedAt": "2026-11-29T12:01:31.926Z"
+}
