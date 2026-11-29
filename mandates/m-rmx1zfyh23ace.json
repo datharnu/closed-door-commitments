@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "mandateId": "m-rmx1zfyh23ace",
+  "side": "seller",
+  "item": "Sony A7 III body",
+  "currency": "USD",
+  "targetCents": 55000,
+  "rounds": 6,
+  "maxConcessionBp": 3500,
+  "marginBp": 1500,
+  "tickCents": 500,
+  "cSched": "673055b20d0abbecb99136fe840f388a7637f0db67002c4a88f7b3621f961942",
+  "cLimit": "35344517eebd3b1c485ca99db1fe3b96be0aed928c362793223cd60d0a1141c9",
+  "keeperKey": "WyFVmp0r6YEPncI5n_6p9AVZzIav6lwYYvPDnrnxVuU",
+  "publishedAt": "2026-11-29T15:17:04.456Z"
+}
